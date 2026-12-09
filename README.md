@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="sketlo banner" width="100%">
+</p>
+
 # Sketlo — Version 1
 
 An original Brave new-tab extension in Yash's app design style: lavender dotted paper, white rounded cards, purple pill buttons, pastel accents and a blob mascot. It is inspired by the feature set of BetterTab and couch-tv, but it does not copy BetterTab code or assets.
