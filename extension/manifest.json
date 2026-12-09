@@ -1,0 +1,69 @@
+{
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "js/watch-core.js",
+        "js/watch-netflix.js"
+      ],
+      "matches": [
+        "*://www.netflix.com/*"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "js": [
+        "js/watch-core.js",
+        "js/watch-prime.js"
+      ],
+      "matches": [
+        "*://*.primevideo.com/*",
+        "*://*.amazon.in/gp/video/*",
+        "*://*.amazon.com/gp/video/*",
+        "*://*.amazon.co.uk/gp/video/*",
+        "*://*.amazon.de/gp/video/*"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "js": [
+        "js/watch-core.js",
+        "js/watch-hotstar.js"
+      ],
+      "matches": [
+        "*://*.hotstar.com/*",
+        "*://*.jiohotstar.com/*"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; img-src 'self' data: blob: chrome-extension: https:;"
+  },
+  "description": "A doodle-style new tab for Brave with modes, a dock, widgets, notes and local-first privacy.",
+  "icons": {
+    "128": "assets/icon128.png",
+    "16": "assets/icon16.png",
+    "32": "assets/icon32.png",
+    "48": "assets/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "Sketlo",
+  "optional_host_permissions": [
+    "https://mail.google.com/*",
+    "https://api.github.com/*",
+    "https://gitlab.com/*",
+    "https://*.atlassian.net/*",
+    "https://api.pinterest.com/*",
+    "https://api.open-meteo.com/*",
+    "https://geocoding-api.open-meteo.com/*"
+  ],
+  "permissions": [
+    "storage",
+    "favicon",
+    "geolocation"
+  ],
+  "version": "1.0.0"
+}
