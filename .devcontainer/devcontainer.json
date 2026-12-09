@@ -1,0 +1,12 @@
+{
+  "name": "Sketlo",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  },
+  "postCreateCommand": "node --check extension/js/app.js && node -e \"JSON.parse(require('fs').readFileSync('extension/manifest.json','utf8')); console.log('Sketlo manifest OK')\""
+}
